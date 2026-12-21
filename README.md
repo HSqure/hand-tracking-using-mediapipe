@@ -1,5 +1,7 @@
 # 3D手部追踪、手势计数与距离估算
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE-HSqure) 仅适用于 HSqure 的原创贡献
+
 本项目基于 Python、OpenCV 和 Google 的 MediaPipe 库，实现了一个功能强大且实时的手部追踪系统。它不仅能够精准地识别手部的21个3D关节点，还能根据手指伸展状态进行计数，并利用计算机视觉原理估算手部与摄像头的物理距离。
 
 ![项目截图](Screenshot.png)
